@@ -1,6 +1,6 @@
 # Comparing GIS Sources in the Ukraine War: DeepStateMAP vs. LostArmour
 
-This repository contains the research materials and code for a presentation delivered at the **Annual Conference of the Israel Cartography Association 2025**.  
+This repository contains the research materials and code for a presentation delivered at the **Annual Conference of the Israel Cartography and GIS Society**.  
 The project compares two GIS platforms that map the Ukraine war — **DeepStateMAP (DS)** and **LostArmour (LA)** — highlighting their methodologies, information sources, and biases.
 
 ---
@@ -39,7 +39,7 @@ This structured analysis demonstrates how geopolitical biases are expressed spat
 ## 📜 Citation
 If you use this work, please cite:
 
-> Rosenberg, Daniel (2025). *Comparing GIS Sources in the Ukraine War: DeepStateMAP vs. LostArmour*. Annual Conference of the Israel Cartography Association.
+> Rosenberg, Daniel (2025). *Comparing GIS Sources in the Ukraine War: DeepStateMAP vs. LostArmour*. Annual Conference of the Israel Cartography and GIS Society.
 
 ---
 
